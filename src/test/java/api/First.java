@@ -15,7 +15,7 @@ public class First {
 
         System.out.println(first);
         System.out.println(second);
-        System.out.println("===================");
+
         System.out.println(third);
         System.out.println(litany1);
         System.out.println(litany2);
